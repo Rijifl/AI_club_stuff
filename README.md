@@ -19,14 +19,16 @@
 1. Your webcam feed is processed in real time using face mesh + iris tracking  
 2. The program checks whether your iris movement suggests you’re looking at your phone
 3. If you doomscroll for longer than a set threshold:
-   -  The Skyrim Skeleton interferes with your doomscrolling
+   - The Skyrim Skeleton video pops up to interfere with your doomscrolling
+4. Look back up to dismiss the video and reset the timer
+5. Press **ESC** to exit the program
 
 ---
 
-## Sytem Requirements
-- Operating System: macOS using `osascript`,  `QuickTime Player`
-- Python: 3.9 - 3.12. Not compatible with Python 3.13
-- Permissions: Camera access must be enabled for the terminal running the script.
+## System Requirements
+- Operating System: Windows, macOS, or Linux
+- Python: 3.9+
+- Permissions: Camera access must be enabled for the terminal/application running the script
 
 ---
 
@@ -38,11 +40,13 @@ git clone https://github.com/reinesana/Doomscroll-Skyrim-Edition.git
 ```
 
 ### 2. Install dependencies
-Make sure you are using **Python 3.9-3.12+** on your system. Not compatible with Python 3.13.
+Make sure you are using **Python 3.9+** on your system.
 
 ```bash
 pip install -r requirements.txt
 ```
+
+> **Note:** On first run, the program will automatically download the MediaPipe face landmarker model (~5MB) to the `assets/` folder.
 
 ### 3. Run the program
 ```bash
